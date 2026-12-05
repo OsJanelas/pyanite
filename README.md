@@ -1,4 +1,4 @@
 # pyanite
 my new comeback, after 2 months without activity in this account
 
-password: thereturn
+if your pc was damages, your problem
